@@ -10,4 +10,3 @@ For a sense of how I see the project going, check out the [[Roadmap]].
 
 - [World](World)
 - [Easter Eggs](Easter%20Eggs)
-- [[Support]]

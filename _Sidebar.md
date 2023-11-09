@@ -4,4 +4,3 @@
 - [[Timeline]]
 - [[Roadmap]]
 - [Easter Eggs](Easter%20Eggs)
-- [[Support]]
