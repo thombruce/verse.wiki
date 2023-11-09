@@ -1,4 +1,6 @@
-![Verse Logo](assets/verse-galaxy.png)
+<p align="center">
+  <img width="400px" src="assets/verse-galaxy.png" />
+</p>
 
 Verse is a top-down space adventure game set in the [not too distant future](Timeline.md).
 
