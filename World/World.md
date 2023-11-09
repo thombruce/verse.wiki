@@ -1,3 +1,1 @@
-# World
-
 - [[The Milky Way]]
