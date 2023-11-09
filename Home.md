@@ -8,6 +8,6 @@ For a sense of how I see the project going, check out the [[Roadmap]].
 
 ## Links
 
-- [[World]]
-- [[Easter Eggs]]
+- [World](World)
+- [Easter Eggs](Easter%20Eggs)
 - [[Support]]
