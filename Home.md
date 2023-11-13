@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="500px" src="../.github/assets/verse-galaxy.png" />
+  <img width="500px" src="assets/verse-galaxy.png" />
 </p>
 
 Verse is a top-down space adventure game set in the [not too distant future](Timeline) of our own [galaxy](The%20Milky%20Way).
